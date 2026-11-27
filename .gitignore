@@ -1,0 +1,70 @@
+# === RESTRICTED DATA & INTERNAL WORKING FILES (NEVER COMMIT) ===
+data_internal/
+data_work/
+!data_work/**/.gitkeep
+
+# === AGENT & INTERNAL PLANNING FILES (LOCAL ONLY) ===
+GEMINI.md
+docs/
+
+# Raw proprietary/tabular borehole formats anywhere in the workspace
+*.xlsx
+*.xls
+*.xlsm
+*.grf
+*.DAT
+*.dat
+
+# === PYTHON & ENVIRONMENT ===
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# === JUPYTER ===
+.ipynb_checkpoints/
+
+# === EXPERIMENTS & LARGE ARTIFACTS ===
+experiments/runs/
+experiments/outputs/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+
+# === LATEX BUILD ARTIFACTS ===
+thesis/**/*.aux
+thesis/**/*.bbl
+thesis/**/*.bcf
+thesis/**/*.blg
+thesis/**/*.fdb_latexmk
+thesis/**/*.fls
+thesis/**/*.lof
+thesis/**/*.log
+thesis/**/*.lot
+thesis/**/*.out
+thesis/**/*.run.xml
+thesis/**/*.synctex.gz
+thesis/**/*.toc
+thesis/build/
+
+# === OS & IDE ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
