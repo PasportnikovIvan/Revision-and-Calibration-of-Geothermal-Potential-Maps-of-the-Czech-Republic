@@ -1,0 +1,53 @@
+[project]
+name = "geotherm"
+version = "0.1.0"
+description = "Hybrid physics-informed ML and uncertainty quantification pipeline for geothermal potential mapping of the Czech Republic."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "ipykernel>=6.29.5",
+    "jupyter>=1.1.1",
+    "lxml>=5.3.0",
+    "matplotlib>=3.9.2",
+    "numpy>=2.1.0",
+    "olefile>=0.47",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "polars>=1.12.0",
+    "pyarrow>=18.0.0",
+    "pypdf>=5.1.0",
+    "pyproj>=3.7.0",
+    "python-docx>=1.1.2",
+    "pyyaml>=6.0.2",
+    "scipy>=1.14.1",
+    "seaborn>=0.13.2",
+    "xlrd>=2.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.3",
+    "ruff>=0.7.4",
+]
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geotherm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = ["E501"]

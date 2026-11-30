@@ -6,6 +6,8 @@ data_work/
 # === AGENT & INTERNAL PLANNING FILES (LOCAL ONLY) ===
 GEMINI.md
 docs/
+.agent/
+.agents/
 
 # Raw proprietary/tabular borehole formats anywhere in the workspace
 *.xlsx
